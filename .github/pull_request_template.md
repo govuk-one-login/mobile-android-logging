@@ -15,30 +15,9 @@
 
 ## Checklist
 
-### Before creating the pull request
-
-- [ ] Commit messages that conform to conventional commit messages.
-- [ ] Ran the app locally ensuring it builds.
-- [ ] Tests pass locally.
-- [ ] Pull request has a clear title with a short description about the feature or update.
-- [ ] Created a `draft` pull request if it's not ready for review.
-
-### Before the CODEOWNERS review the pull request
-
-- [ ] Complete all Acceptance Criteria within Jira ticket.
-- [ ] Self-review code.
-- [ ] Successfully run changes on a testing device.
-- [ ] Complete automated Testing:
-  * [ ] Unit Tests.
-  * [ ] Integration Tests.
-  * [ ] Instrumentation / Emulator Tests.
-- [ ] Review [Accessibility considerations].
-- [ ] Handle PR comments.
-
-### Before merging the pull request
-
-- [ ] [Sonar cloud report] passes inspections for your PR.
-- [ ] Resolve all comments.
+- [ ] Check against acceptance criteria
+- [ ] Add automated tests
+- [ ] Self-review code
 
 [Sonar cloud report]: https://sonarcloud.io/project/overview?id=mobile-android-logging
 [Accessibility considerations]: https://developer.android.com/guide/topics/ui/accessibility/testing
